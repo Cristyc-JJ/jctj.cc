@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const HOST = 'jctj.cc'
-const KEY = '92aeb13dc718492f66fdaeb8ad589500'
+const KEY = 'b394078497e84897943010cb55c0f44b'
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`
 const URL_LIST_FILE = path.resolve('reports/indexnow-urls.txt')
 
