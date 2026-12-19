@@ -27,7 +27,8 @@ function toCanonicalUrl(rel) {
 
 // 1. Build Pagefind static search index
 console.log('[postbuild] Generating Pagefind search index...')
-execSync(`npx.cmd pagefind --site "${DIST_DIR}"`, { stdio: 'inherit' })
+const npxBin = process.platform === 'win32' ? 'npx.cmd' : 'npx'
+execSync(`${npxBin} pagefind --site "${DIST_DIR}"`, { stdio: 'inherit' })
 
 // 2. Collect URLs & metadata for RSS + IndexNow manifest
 const htmlFiles = collectHtmlFiles(DIST_DIR)

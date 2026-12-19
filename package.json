@@ -6,7 +6,7 @@
   "description": "JCTJ.CC｜机场推荐：中文机场推荐、品牌档案、套餐比较与网络知识平台",
   "scripts": {
     "dev": "vitepress dev docs",
-    "build": "vitepress build docs && node scripts/postbuild.mjs",
+    "build": "vitepress build docs",
     "preview": "vitepress preview docs",
     "postbuild": "node scripts/postbuild.mjs",
     "seo:check": "node scripts/seo-audit.mjs"
