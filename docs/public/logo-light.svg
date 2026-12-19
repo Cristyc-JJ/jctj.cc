@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="JCTJ 机场推荐反白标志">
+  <defs>
+    <linearGradient id="pearl-surface" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F5F5F4"/>
+      <stop offset="100%" stop-color="#ECECEC"/>
+    </linearGradient>
+    <linearGradient id="obs-stroke" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#383838"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#pearl-surface)" stroke="#D9D9D9" stroke-width="2.5"/>
+  <path d="M40 30V84C40 94 33 100 24 98" stroke="url(#obs-stroke)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 52H54" stroke="#383838" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M40 54L25 76" stroke="#A6A6A6" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M66 36V76C66 90 74 98 88 98C96 98 102 93 102 85V78" stroke="#171717" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66 36H88C94 36 98 40 98 46V68" stroke="#383838" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="98" cy="36" r="5.5" fill="#171717"/>
+  <circle cx="98" cy="36" r="2.5" fill="#FFFFFF"/>
+</svg>

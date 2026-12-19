@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" role="img" aria-label="JCTJ 机场推荐黑曜石标志">
+  <defs>
+    <linearGradient id="obs-body" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#383838"/>
+      <stop offset="45%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="silver-edge" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#A6A6A6"/>
+      <stop offset="70%" stop-color="#ECECEC"/>
+      <stop offset="100%" stop-color="#525252"/>
+    </linearGradient>
+    <linearGradient id="silver-accent" x1="48" y1="24" x2="104" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECECEC"/>
+      <stop offset="50%" stop-color="#A6A6A6"/>
+      <stop offset="100%" stop-color="#D9D9D9"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Obsidian Monolith Base -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#obs-body)" stroke="url(#silver-edge)" stroke-width="2.5"/>
+  <!-- Geometric '机' left radical (木) + 'J' hook fusion -->
+  <!-- Vertical spine forming both 木 stem and J stem -->
+  <path d="M40 30V84C40 94 33 100 24 98" stroke="#FFFFFF" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Horizontal crossbar of 木 -->
+  <path d="M26 52H54" stroke="url(#silver-accent)" stroke-width="7.5" stroke-linecap="round"/>
+  <!-- Diagonal structural node strut -->
+  <path d="M40 54L25 76" stroke="#A6A6A6" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Right geometric '几' + mirror silver J-arc -->
+  <path d="M66 36V76C66 90 74 98 88 98C96 98 102 93 102 85V78" stroke="url(#silver-accent)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66 36H88C94 36 98 40 98 46V68" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Specular Pearl Node -->
+  <circle cx="98" cy="36" r="5.5" fill="#FFFFFF"/>
+  <circle cx="98" cy="36" r="2.5" fill="#171717"/>
+</svg>

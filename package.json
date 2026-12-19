@@ -1,0 +1,20 @@
+{
+  "name": "jctj-cc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JCTJ.CC｜机场推荐：中文机场推荐、品牌档案、套餐比较与网络知识平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/postbuild.mjs",
+    "preview": "vitepress preview docs",
+    "postbuild": "node scripts/postbuild.mjs",
+    "seo:check": "node scripts/seo-audit.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13",
+    "typescript": "^5.7.3",
+    "pagefind": "^1.3.0"
+  }
+}

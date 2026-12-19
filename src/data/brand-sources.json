@@ -1,0 +1,98 @@
+[
+  {
+    "brandId": "edge-nova",
+    "sourceUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "edgenova 线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA；公开参考参数核对自公开收录页，详细面板套餐需注册登录后复核。"
+  },
+  {
+    "brandId": "jilianyun",
+    "sourceUrl": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "guangnianti",
+    "sourceUrl": "https://gnt001.gntvipaff.cc/#/?code=MGibKzrz",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "sujie",
+    "sourceUrl": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "速界 线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "kuaili",
+    "sourceUrl": "https://yj2081.kuailiaff.com/#/register?code=531W9eSU",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "快狸 线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "kexinyun",
+    "sourceUrl": "https://shadow_vps.kosingaff.com/#/register?code=R2ekQaIx",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "可信云 线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "yunjiexian",
+    "sourceUrl": "https://youxia01.yunjiexianaff.com/#/?code=XSJTV7XT",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "dalaoyun",
+    "sourceUrl": "https://liu01.dalaoyunaff.com/#/?code=LqIwc3Nf",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "大佬云线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "huanqiuti",
+    "sourceUrl": "https://123pps01.huanqiutiaff.com/#/?code=1T3PsUTF",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "环球梯线路线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "shandianshu",
+    "sourceUrl": "https://eothvip01.shandianshuaff.com/#/?code=EfJpujr9",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "闪电鼠线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  },
+  {
+    "brandId": "liulianyun",
+    "sourceUrl": "https://853vip01.liulianyunaff.com/#/?code=cFwn3C3v",
+    "probeStatus": "连接超时 (8s)",
+    "pageTitle": "待核验",
+    "checkedAt": "2026-12-19",
+    "notes": "首次探测连接超时，需人工通过备用线路核验。"
+  },
+  {
+    "brandId": "shenxing",
+    "sourceUrl": "https://fugui0077.shenxingaff.com/#/?code=5L345JjO",
+    "probeStatus": "HTTP 200",
+    "pageTitle": "线路检测",
+    "checkedAt": "2026-12-19",
+    "notes": "官方入口为线路检测 SPA，未暴露公开静态套餐 API。"
+  }
+]

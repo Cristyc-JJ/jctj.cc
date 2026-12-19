@@ -1,0 +1,272 @@
+:root {
+  /* Obsidian Pearl｜黑曜石珍珠 8-Color Core Palette */
+  --op-white: #FFFFFF;
+  --op-mist: #F5F5F4;
+  --op-obsidian: #171717;
+  --op-graphite: #383838;
+  --op-silver: #A6A6A6;
+  --op-pearl: #D9D9D9;
+  --op-silver-mist: #ECECEC;
+  --op-deep-obsidian: #080808;
+
+  /* VitePress Theme Overrides */
+  --vp-c-bg: var(--op-white);
+  --vp-c-bg-alt: var(--op-mist);
+  --vp-c-bg-elv: rgba(255, 255, 255, 0.94);
+  --vp-c-bg-soft: var(--op-mist);
+
+  --vp-c-text-1: var(--op-obsidian);
+  --vp-c-text-2: var(--op-graphite);
+  --vp-c-text-3: #666666;
+
+  --vp-c-border: var(--op-pearl);
+  --vp-c-divider: var(--op-silver-mist);
+  --vp-c-gutter: var(--op-silver-mist);
+
+  --vp-c-brand-1: var(--op-obsidian);
+  --vp-c-brand-2: var(--op-graphite);
+  --vp-c-brand-3: var(--op-deep-obsidian);
+  --vp-c-brand-soft: var(--op-silver-mist);
+
+  --vp-font-family-base: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono", "Fira Code", Consolas, monospace;
+
+  --vp-nav-height: 68px;
+  --vp-layout-max-width: 1380px;
+}
+
+html, body {
+  background-color: var(--op-white) !important;
+  color: var(--op-graphite);
+  font-family: var(--vp-font-family-base);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* Pure White Glass Navigation */
+.VPNavBar {
+  background-color: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid rgba(217, 217, 217, 0.7) !important;
+}
+
+.VPNavBar .title,
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .button {
+  color: var(--op-obsidian) !important;
+  font-weight: 500;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active {
+  color: var(--op-deep-obsidian) !important;
+}
+
+/* Red HOT badge on 机场推荐 nav item */
+.nav-hot-badge {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #DC2626;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
+}
+
+/* Rounded Glass Dropdowns */
+.VPMenu {
+  background: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--op-pearl) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 20px 44px -12px rgba(8, 8, 8, 0.12), 0 0 0 1px rgba(255, 255, 255, 0.6) inset !important;
+  padding: 8px !important;
+}
+
+.VPMenuLink .link {
+  border-radius: 10px !important;
+  color: var(--op-graphite) !important;
+}
+
+.VPMenuLink .link:hover {
+  background-color: var(--op-mist) !important;
+  color: var(--op-obsidian) !important;
+}
+
+/* Mobile Drawer */
+.VPNavScreen {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(20px);
+}
+
+/* Editorial Content Readability */
+.vp-doc {
+  color: var(--op-graphite);
+  line-height: 1.82;
+  font-size: 16px;
+}
+
+.vp-doc h1 {
+  color: var(--op-obsidian);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+}
+
+.vp-doc h2 {
+  color: var(--op-obsidian);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  border-top: 1px solid var(--op-silver-mist);
+  padding-top: 1.75rem;
+  margin-top: 2.5rem;
+}
+
+.vp-doc h3 {
+  color: var(--op-obsidian);
+  font-weight: 650;
+}
+
+.vp-doc a {
+  color: var(--op-obsidian);
+  text-decoration-color: var(--op-silver);
+  text-underline-offset: 4px;
+}
+
+.vp-doc a:hover {
+  text-decoration-color: var(--op-obsidian);
+}
+
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  border-radius: 14px;
+  border: 1px solid var(--op-pearl);
+  background: var(--op-white);
+}
+
+.vp-doc th {
+  background-color: var(--op-mist);
+  color: var(--op-obsidian);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.vp-doc th, .vp-doc td {
+  border-color: var(--op-silver-mist);
+  padding: 12px 16px;
+}
+
+/* Obsidian Pearl Reusable Utility Surfaces */
+.op-glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--op-pearl);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px -12px rgba(23, 23, 23, 0.08), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.op-glass-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--op-silver);
+  box-shadow: 0 22px 44px -16px rgba(8, 8, 8, 0.14);
+}
+
+.op-obsidian-stage {
+  background: linear-gradient(145deg, #1d1d1d 0%, #171717 48%, #080808 100%);
+  color: var(--op-white);
+  border: 1px solid rgba(166, 166, 166, 0.35);
+  border-radius: 24px;
+  box-shadow: 0 28px 60px -18px rgba(8, 8, 8, 0.35), 0 1px 0 rgba(255, 255, 255, 0.15) inset;
+  position: relative;
+  overflow: hidden;
+}
+
+.op-btn-obsidian {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  background: var(--op-obsidian);
+  color: var(--op-white) !important;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none !important;
+  border: 1px solid var(--op-obsidian);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.op-btn-obsidian:hover {
+  background: var(--op-deep-obsidian);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -8px rgba(8, 8, 8, 0.4);
+}
+
+.op-btn-pearl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  background: var(--op-white);
+  color: var(--op-obsidian) !important;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none !important;
+  border: 1px solid var(--op-pearl);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.op-btn-pearl:hover {
+  background: var(--op-mist);
+  border-color: var(--op-silver);
+}
+
+.op-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--op-silver-mist);
+  color: var(--op-obsidian);
+  border: 1px solid var(--op-pearl);
+}
+
+.op-badge-obsidian {
+  background: var(--op-obsidian);
+  color: var(--op-white);
+  border-color: var(--op-silver);
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Mobile Responsive Guards */
+@media (max-width: 768px) {
+  .vp-doc h1 {
+    font-size: 1.75rem;
+    word-break: break-word;
+  }
+}
