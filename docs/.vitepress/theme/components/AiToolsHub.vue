@@ -21,7 +21,7 @@ const filteredTools = computed(() => {
   <div class="op-ai-hub">
     <section class="op-ai-hero">
       <div class="op-ai-container">
-        <span class="op-badge">机场推荐中心 · AI 工具与网络连接专区</span>
+        <span class="op-badge">权威机场推荐 · AI 工具与网络连接专区</span>
         <h1 class="op-ai-h1">AI 工具库、产品图标矩阵与 AI 下载/网络指南</h1>
         <p class="op-ai-sub">
           收录 36 款主流 AI 对话、AI 编程、图像视频与音频效率产品，集中解决 <strong>AI 客户端与 App 下载失败</strong>、<strong>地区限制报错</strong>、<strong>终端 CLI 代理配置</strong> 与 <strong>IP 出口风控</strong> 问题。（提示：AI 平台风控策略会动态调整，建议搭配固定地区节点与分流规则使用。）

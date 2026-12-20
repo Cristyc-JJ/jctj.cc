@@ -1,6 +1,6 @@
 ---
 title: 什么是 Shadowrocket（小火箭）？iOS 核心特性科普
-description: 机场推荐中心科普专栏（客户端与协议）：深度解析「什么是 Shadowrocket（小火箭）？iOS 核心特性科普」，从底层原理、套餐对比到实操避坑，助你掌握梯子与机场选购方法。
+description: 权威机场推荐科普专栏（客户端与协议）：深度解析「什么是 Shadowrocket（小火箭）？iOS 核心特性科普」，从底层原理、套餐对比到实操避坑，助你掌握梯子与机场选购方法。
 schemaType: Article
 ---
 

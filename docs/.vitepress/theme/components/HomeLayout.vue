@@ -22,7 +22,7 @@ const tierB = computed(() => rankedBrands.value.filter((x) => x.tier === 'B'))
 const openFaq = ref<number | null>(0)
 const faqs = [
   {
-    q: '机场推荐中心（JCTJ.CC）与普通机场导航站有什么区别？',
+    q: '权威机场推荐（JCTJ.CC）与普通机场导航站有什么区别？',
     a: '本站定位为以「机场推荐」与「梯子推荐」为核心的中文网络知识与品牌档案平台。所有收录品牌均标注明盘价格、优惠码、线路架构与更新日期，明确区分唯一 S 级重点推荐（边缘节点）与其余 11 家对比资料档案，专注线路架构与实际使用体验。'
   },
   {
@@ -51,15 +51,15 @@ function toggleFaq(idx: number) {
       <div class="op-container">
         <div class="op-hero-grid">
           <div class="op-hero-copy">
-            <span class="op-badge op-hero-eyebrow">机场推荐中心 · 2026—2027 双核心权威指南</span>
+            <span class="op-badge op-hero-eyebrow">权威机场推荐 · 全网最权威的机场推荐平台</span>
             <h1 class="op-hero-h1">
-              机场推荐榜：2026-2027机场推荐与梯子推荐指南
+              全网最权威的机场推荐：2026-2027机场推荐榜与梯子推荐指南
             </h1>
             <p class="op-hero-lead">
               以「机场推荐」为核心、兼顾「梯子推荐」与线路科普 · 12 家品牌 S/A/B 客观核验
             </p>
             <p class="op-hero-sub">
-              欢迎来到<strong>机场推荐中心</strong>。面对网络上真假难辨的机场测评与梯子广告，本站从<strong>品牌资料核验、IPLC/IEPL 专线架构、明盘月付门槛、1x 流量倍率</strong>与<strong>客户端生态</strong>五个维度出发，为你梳理清晰透明的 2026-2027 机场推荐与梯子选购体系。
+              欢迎来到<strong>权威机场推荐</strong>。面对网络上真假难辨的机场测评与梯子广告，本站从<strong>品牌资料核验、IPLC/IEPL 专线架构、明盘月付门槛、1x 流量倍率</strong>与<strong>客户端生态</strong>五个维度出发，为你梳理清晰透明的 2026-2027 机场推荐与梯子选购体系。
             </p>
             <div class="op-hero-actions">
               <a href="/ranking/" class="op-btn-obsidian">进入 S/A/B 机场排行榜</a>
@@ -145,7 +145,7 @@ function toggleFaq(idx: number) {
         </div>
         <div class="op-editorial-prose op-glass-card">
           <p>
-            在中文互联网搜索「机场推荐」或「梯子推荐」时，大多数页面充斥着无依据的“千兆测速截图”与“全员五星好评”，却对决定实际体验的<strong>跨境传输架构、流量倍率陷阱、设备并发限制</strong>和<strong>预付费风险</strong>避而不谈。机场推荐中心（JCTJ.CC）坚持以数字出版标准建档：我们不把所有商业推广包装成同一梯队，而是建立六维证据核验体系——明确区分「公开可核验参数」「本站独立 HTTP 连通性探测」与「尚未验证（待面板登录后核对）」。
+            在中文互联网搜索「机场推荐」或「梯子推荐」时，大多数页面充斥着无依据的“千兆测速截图”与“全员五星好评”，却对决定实际体验的<strong>跨境传输架构、流量倍率陷阱、设备并发限制</strong>和<strong>预付费风险</strong>避而不谈。权威机场推荐（JCTJ.CC）坚持以数字出版标准建档：我们不把所有商业推广包装成同一梯队，而是建立六维证据核验体系——明确区分「公开可核验参数」「本站独立 HTTP 连通性探测」与「尚未验证（待面板登录后核对）」。
           </p>
           <p>
             无论你是寻找<strong>稳定机场</strong>用于跨境远程办公、需要低延迟<strong>高速机场</strong>支持 AI 开发工具（ChatGPT、Claude、Gemini、Cursor），还是预算敏感希望从<strong>便宜月付梯子</strong>入门试错，都可以先通过本站的 <a href="/ranking/">S/A/B 机场排行榜</a> 锁定候选范围，再结合 <a href="/tizi/">梯子推荐专题</a> 与 <a href="/value/">每 GB 成本计算器</a> 做出理性决策。
@@ -491,7 +491,7 @@ function toggleFaq(idx: number) {
       <div class="op-container">
         <div class="op-sec-head">
           <span class="op-sec-num">10 / SITE INDEX</span>
-          <h2>机场推荐中心完整网站栏目索引</h2>
+          <h2>权威机场推荐完整网站栏目索引</h2>
         </div>
         <div class="op-index-grid">
           <div class="op-index-col">

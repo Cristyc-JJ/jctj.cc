@@ -49,7 +49,7 @@ function toggle(id: string) {
   <div class="op-faq-hub">
     <section class="op-faq-hero">
       <div class="op-faq-container">
-        <span class="op-badge">机场推荐中心 · 独立机场问题库（共 {{ FAQ_ITEMS.length }} 题）</span>
+        <span class="op-badge">权威机场推荐 · 独立机场问题库（共 {{ FAQ_ITEMS.length }} 题）</span>
         <h1 class="op-faq-h1">机场常见问题库（150+ 题）：购买、套餐、线路、客户端与 AI 连接</h1>
         <p class="op-faq-sub">
           按 7 大高频场景分类整理 {{ FAQ_ITEMS.length }} 个常见使用问题，点击即可展开直接答案，核心专题附带完整教程直达链接。

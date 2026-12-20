@@ -4,9 +4,9 @@ const SITE_URL = 'https://jctj.cc'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '机场推荐中心',
-  titleTemplate: ':title｜机场推荐中心',
-  description: '机场推荐中心（jctj.cc）是以机场推荐为核心、同时覆盖梯子推荐、机场排行榜、品牌评测、套餐对比与技术科普的中文专业平台。',
+  title: '权威机场推荐',
+  titleTemplate: ':title｜权威机场推荐',
+  description: '权威机场推荐（jctj.cc）是以机场推荐为核心、同时覆盖梯子推荐、机场排行榜、品牌评测、套餐对比与技术科普的中文专业平台。',
   appearance: false,
   cleanUrls: true,
   lastUpdated: true,
@@ -41,7 +41,7 @@ export default defineConfig({
       {
         '@type': 'Organization',
         '@id': `${SITE_URL}/#organization`,
-        name: '机场推荐中心',
+        name: '权威机场推荐',
         url: SITE_URL,
         logo: `${SITE_URL}/logo-dark.svg`
       },
@@ -49,7 +49,7 @@ export default defineConfig({
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: '机场推荐中心',
+        name: '权威机场推荐',
         publisher: { '@id': `${SITE_URL}/#organization` },
         inLanguage: 'zh-CN'
       },
@@ -166,8 +166,8 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: { light: '/logo-dark.svg', dark: '/logo-dark.svg', alt: '机场推荐中心' },
-    siteTitle: '机场推荐中心',
+    logo: { light: '/logo-dark.svg', dark: '/logo-dark.svg', alt: '权威机场推荐' },
+    siteTitle: '权威机场推荐',
     outline: {
       level: [2, 3],
       label: '本页目录'
@@ -382,8 +382,8 @@ export default defineConfig({
     },
 
     footer: {
-      message: '机场推荐中心 · 2026-2027 机场推荐、梯子推荐与线路选购指南',
-      copyright: 'Copyright © 2026-2027 机场推荐中心'
+      message: '权威机场推荐 · 2026-2027 机场推荐、梯子推荐与线路选购指南',
+      copyright: 'Copyright © 2026-2027 权威机场推荐'
     }
   }
 })

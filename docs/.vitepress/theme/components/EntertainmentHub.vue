@@ -70,7 +70,7 @@ const sections = [
       <div class="op-ent-container">
         <div class="op-obsidian-stage op-ent-banner">
           <div class="op-ent-banner-copy">
-            <span class="op-badge op-badge-obsidian">机场推荐中心 · 影视娱乐延伸专栏</span>
+            <span class="op-badge op-badge-obsidian">权威机场推荐 · 影视娱乐延伸专栏</span>
             <h1 class="op-ent-h1">AI 漫剧、精品短剧与海外流媒体观看指南</h1>
             <p class="op-ent-sub">
               围绕 <strong>AI 漫剧</strong>、<strong>竖屏短剧</strong>、<strong>成人向剧情短剧（18+）</strong> 与 <strong>海外流媒体网络优化</strong> 建立的独立专题。本栏目作为机场推荐与梯子选购的延伸指南，帮助观影用户在合规前提下获得更流畅、更私密的影音体验。

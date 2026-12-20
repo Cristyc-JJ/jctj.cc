@@ -23,4 +23,4 @@ schemaType: Article
 
 - [返回 AI 漫剧与短剧娱乐专题总览](/entertainment/)
 - [观看影音内容时如何保护个人隐私](/entertainment/privacy-security/)
-- [返回机场推荐中心首页](/)
+- [返回权威机场推荐首页](/)
