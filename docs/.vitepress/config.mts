@@ -207,6 +207,18 @@ export default defineConfig({
         ]
       },
       { text: 'AI 指南', link: '/ai/' },
+      {
+        text: '影视娱乐',
+        items: [
+          { text: '影视娱乐总览', link: '/entertainment/' },
+          { text: 'AI 漫剧', link: '/entertainment/ai-comics/' },
+          { text: '精品短剧', link: '/entertainment/short-dramas/' },
+          { text: '成人向剧情短剧 (18+)', link: '/entertainment/mature-dramas/' },
+          { text: '海外流媒体指南', link: '/entertainment/streaming-guide/' },
+          { text: '短剧观看体验', link: '/entertainment/viewing-experience/' },
+          { text: '影音隐私与安全', link: '/entertainment/privacy-security/' }
+        ]
+      },
       { text: '问题库', link: '/faq/' },
       { text: '搜索', link: '/search/' }
     ],
@@ -346,6 +358,24 @@ export default defineConfig({
             { text: '机场套餐流量倍率完整解释', link: '/articles/traffic-multiplier-explained/' },
             { text: '12 家品牌套餐与服务资料对比', link: '/articles/12-brands-comparison/' },
             { text: '购买前需要核实的关键问题', link: '/articles/pre-purchase-checklist/' }
+          ]
+        }
+      ],
+      '/entertainment/': [
+        {
+          text: 'AI 漫剧与短剧娱乐',
+          items: [
+            { text: '影视娱乐总览', link: '/entertainment/' },
+            { text: 'AI 漫剧：技术与观看', link: '/entertainment/ai-comics/' },
+            { text: '2026 AI 漫剧趋势', link: '/entertainment/ai-comics-trends/' },
+            { text: '精品竖屏短剧体验', link: '/entertainment/short-dramas/' },
+            { text: '成人向剧情短剧 (18+)', link: '/entertainment/mature-dramas/' },
+            { text: '海外流媒体网络要求', link: '/entertainment/streaming-guide/' },
+            { text: '流媒体机场选购指南', link: '/entertainment/streaming-airport-selection/' },
+            { text: '短剧卡顿与画质排查', link: '/entertainment/viewing-experience/' },
+            { text: '手机端短剧客户端配置', link: '/entertainment/mobile-setup/' },
+            { text: '影音隐私与安全保护', link: '/entertainment/privacy-security/' },
+            { text: '地区限制与合规注意事项', link: '/entertainment/legal-compliance/' }
           ]
         }
       ]

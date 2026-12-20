@@ -18,6 +18,8 @@ import EmbeddedRankingBoard from './components/EmbeddedRankingBoard.vue'
 import WikiHub from './components/WikiHub.vue'
 import ToolsHub from './components/ToolsHub.vue'
 import EdgeNovaPromoCard from './components/EdgeNovaPromoCard.vue'
+import AgeNoticeGate from './components/AgeNoticeGate.vue'
+import EntertainmentHub from './components/EntertainmentHub.vue'
 
 export default {
   extends: DefaultTheme,
@@ -38,5 +40,7 @@ export default {
     app.component('WikiHub', WikiHub)
     app.component('ToolsHub', ToolsHub)
     app.component('EdgeNovaPromoCard', EdgeNovaPromoCard)
+    app.component('AgeNoticeGate', AgeNoticeGate)
+    app.component('EntertainmentHub', EntertainmentHub)
   }
 } satisfies Theme
