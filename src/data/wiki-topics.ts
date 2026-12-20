@@ -12,7 +12,7 @@ export const WIKI_TOPICS: WikiTopic[] = [
   { num: '01', slug: 'how-to-choose-airport', title: '怎么选机场：新手挑选机场的 5 个核心维度', category: '选型入门', summary: '从线路架构、明盘月付、1x 倍率、设备数到客户端兼容性的完整决策模型。' },
   { num: '02', slug: 'what-is-airport', title: '什么是“机场”：代理节点订阅服务科普', category: '选型入门', summary: '解释“机场”俗称的由来、SS/SSR/V2Ray 订阅机制与工作流程。' },
   { num: '03', slug: 'airport-vs-vpn', title: '机场和传统 VPN 有什么区别？', category: '选型入门', summary: '对比规则分流与全局隧道在速度、延迟、流媒体与成本上的差异。' },
-  { num: '04', slug: 'airport-metrics', title: '看懂机场推荐指标：如何分辨真实实力与广告宣传', category: '选型入门', summary: '拆解运营年限、入口连通性、明盘定价与倍率透明度四大硬指标。' },
+  { num: '04', slug: 'airport-metrics', title: '看懂机场推荐指标：如何分辨综合实力与广告宣传', category: '选型入门', summary: '拆解运营年限、入口连通性、明盘定价与倍率透明度四大硬指标。' },
   { num: '05', slug: 'monthly-vs-annual', title: '月付还是年付：不同使用阶段的计费周期策略', category: '套餐与计费', summary: '量化对比首月试错成本与长周期预付费锁定风险。' },
   { num: '06', slug: 'what-is-iplc', title: '什么是 IPLC 国际私有租用专线？', category: '线路与节点', summary: '解析运营商级内网点对点专线为何能规避公网国际出口拥堵。' },
   { num: '07', slug: 'what-is-iepl', title: '什么是 IEPL 国际以太网专线？与 IPLC 有何异同', category: '线路与节点', summary: '对比二层以太网专线与传统 IPLC 在延迟、带宽弹性与成本上的差异。' },

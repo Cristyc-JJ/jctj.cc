@@ -27,7 +27,7 @@ const costPerGb = computed(() => {
     <div class="op-calc-head">
       <span class="op-badge">交互式测算工具</span>
       <h3>机场套餐实际每 GB 成本计算器</h3>
-      <p>输入任意套餐的实付价格、名义流量、节点倍率与计费月数，测算真实可用的每 GB 流量单价。</p>
+      <p>输入任意套餐的实付价格、名义流量、节点倍率与计费月数，测算实际可用的每 GB 流量单价。</p>
     </div>
 
     <div class="op-calc-inputs">

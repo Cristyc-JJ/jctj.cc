@@ -41,10 +41,10 @@ const filteredClients = computed(() => {
         />
       </section>
 
-      <!-- 第二部分：客户端推荐（按设备选工具 + 真实 Logo） -->
+      <!-- 第二部分：客户端推荐（按设备选工具 + 品牌图标） -->
       <section class="op-tools-sec">
         <div class="op-sec-label">STEP 02 · 按设备装客户端</div>
-        <h2 class="op-tools-h2">第二部分：电脑和手机客户端推荐及官方下载（真实 Logo 矩阵）</h2>
+        <h2 class="op-tools-h2">第二部分：电脑和手机客户端推荐及官方下载</h2>
         <p class="op-tools-lead">
           按设备快速推荐：<strong>Windows/macOS</strong> 首选 Clash Verge Rev 或 v2rayN；<strong>iOS (iPhone/iPad)</strong> 必备 Shadowrocket（小火箭）；<strong>Android</strong> 首选 Clash Meta for Android 或 v2rayNG。
         </p>

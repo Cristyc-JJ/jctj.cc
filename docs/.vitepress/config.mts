@@ -352,7 +352,7 @@ export default defineConfig({
     },
 
     footer: {
-      message: '机场推荐中心 · Obsidian Pearl 数字出版架构 · 仅收录可核验资料，未核验字段均如实标注',
+      message: '机场推荐中心 · 2026-2027 机场推荐、梯子推荐与线路选购指南',
       copyright: 'Copyright © 2026-2027 机场推荐中心'
     }
   }

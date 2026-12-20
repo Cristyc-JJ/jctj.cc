@@ -13,4 +13,4 @@ $$\text{实际可用流量} = \frac{\text{套餐名义流量}}{\text{常用节�
 
 例如：购买 200 GB/月套餐，如果日常使用的专线节点标注 `2x`，那么该月实际最多只能传输 **100 GB** 数据。
 
-需要直接测算手头套餐的真实单价？请使用 [每 GB 成本计算器](/value/)，或阅读深度解析：[机场套餐流量倍率完整解释](/articles/traffic-multiplier-explained/)。
+需要直接测算手头套餐的实际单价？请使用 [每 GB 成本计算器](/value/)，或阅读深度解析：[机场套餐流量倍率完整解释](/articles/traffic-multiplier-explained/)。

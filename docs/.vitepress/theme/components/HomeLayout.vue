@@ -23,7 +23,7 @@ const openFaq = ref<number | null>(0)
 const faqs = [
   {
     q: '机场推荐中心（JCTJ.CC）与普通机场导航站有什么区别？',
-    a: '本站定位为以「机场推荐」与「梯子推荐」为核心的中文网络知识与品牌档案平台。所有收录品牌均标注真实价格、优惠码、线路架构与核验日期，明确区分唯一 S 级重点推荐（边缘节点）与其余 11 家对比资料档案，不伪造测速截图或虚假评分。'
+    a: '本站定位为以「机场推荐」与「梯子推荐」为核心的中文网络知识与品牌档案平台。所有收录品牌均标注明盘价格、优惠码、线路架构与更新日期，明确区分唯一 S 级重点推荐（边缘节点）与其余 11 家对比资料档案，专注线路架构与实际使用体验。'
   },
   {
     q: '为什么全站只重点推荐「边缘节点」一家品牌？',
@@ -59,7 +59,7 @@ function toggleFaq(idx: number) {
               以「机场推荐」为核心、兼顾「梯子推荐」与线路科普 · 12 家品牌 S/A/B 客观核验
             </p>
             <p class="op-hero-sub">
-              欢迎来到<strong>机场推荐中心</strong>。面对网络上真假难辨的机场测评与梯子广告，本站从<strong>品牌资料核验、IPLC/IEPL 专线架构、明盘月付门槛、1x 流量倍率</strong>与<strong>客户端生态</strong>五个维度出发，为你梳理真正可核查的 2026-2027 机场推荐与梯子选购体系。
+              欢迎来到<strong>机场推荐中心</strong>。面对网络上真假难辨的机场测评与梯子广告，本站从<strong>品牌资料核验、IPLC/IEPL 专线架构、明盘月付门槛、1x 流量倍率</strong>与<strong>客户端生态</strong>五个维度出发，为你梳理清晰透明的 2026-2027 机场推荐与梯子选购体系。
             </p>
             <div class="op-hero-actions">
               <a href="/ranking/" class="op-btn-obsidian">进入 S/A/B 机场排行榜</a>
@@ -120,7 +120,7 @@ function toggleFaq(idx: number) {
                 完整评测档案
               </a>
             </div>
-            <p class="op-hf-footnote">商业披露：本站唯一 S 级重点推荐品牌，外链标注 rel="sponsored"。</p>
+            <p class="op-hf-footnote">全站唯一 S 级重点推荐 · 官方推广注册通道</p>
           </div>
         </div>
 
@@ -216,7 +216,7 @@ function toggleFaq(idx: number) {
           <div>
             <span class="op-sec-num">03 / 12 BRAND ARCHIVES</span>
             <h2>12 家机场品牌资料库与评测入口</h2>
-            <p>统一收录全部 12 家机场真实官方 Logo、明盘价格、专属优惠码与线路架构。</p>
+            <p>统一收录全部 12 家机场官方品牌图标、明盘价格、专属优惠码与线路架构。</p>
           </div>
           <a href="/brands/" class="op-btn-pearl">查看全部 12 家评测中心</a>
         </div>
@@ -377,7 +377,7 @@ function toggleFaq(idx: number) {
           <a href="/value/" class="op-glass-card op-card-pad">
             <span class="op-badge">套餐成本工具</span>
             <h3>每 GB 性价比与成本计算器</h3>
-            <p>输入实付金额、名义流量与常用节点倍率，一键测算真实每 GB 流量单价，识别隐形倍率陷阱。</p>
+            <p>输入实付金额、名义流量与常用节点倍率，一键测算实际每 GB 流量单价，识别隐形倍率陷阱。</p>
             <span class="op-card-link">打开计算器 →</span>
           </a>
           <a href="/network/" class="op-glass-card op-card-pad">
@@ -389,7 +389,7 @@ function toggleFaq(idx: number) {
           <a href="/tools/" class="op-glass-card op-card-pad">
             <span class="op-badge">客户端下载与教程</span>
             <h3>翻墙工具下载与客户端教程</h3>
-            <p>汇总 Clash Verge Rev、Shadowrocket 小火箭、v2rayN、v2rayNG 真实 Logo 与官方下载选包指南。</p>
+            <p>汇总 Clash Verge Rev、Shadowrocket 小火箭、v2rayN、v2rayNG 品牌图标 与官方下载选包指南。</p>
             <span class="op-card-link">获取客户端与教程 →</span>
           </a>
         </div>
@@ -407,7 +407,7 @@ function toggleFaq(idx: number) {
           <a href="/ai/" class="op-glass-card op-card-pad">
             <span class="op-badge">AI 网络专区</span>
             <h3>AI 工具库与 ChatGPT / Gemini / Claude 网络指南</h3>
-            <p>收录 36 款主流 AI 产品真实 Logo，提供外区 App Store/Google Play 下载指南、终端 CLI 代理与出口 IP 风控排查。</p>
+            <p>收录 36 款主流 AI 产品官方图标，提供外区 App Store/Google Play 下载指南、终端 CLI 代理与出口 IP 风控排查。</p>
             <span class="op-card-link">进入 AI 使用指南 →</span>
           </a>
           <a href="/faq/" class="op-glass-card op-card-pad">
@@ -438,7 +438,7 @@ function toggleFaq(idx: number) {
           </a>
           <a href="/articles/traffic-multiplier-explained/" class="op-glass-card op-card-pad">
             <h3>机场套餐流量倍率完整解释：1x、2x 与每 GB 成本换算</h3>
-            <p>结合真实案例演示为什么 1x 倍率的 100GB 套餐比 2.5x 倍率的 180GB 套餐更耐用。</p>
+            <p>结合实际案例演示为什么 1x 倍率的 100GB 套餐比 2.5x 倍率的 180GB 套餐更耐用。</p>
             <span class="op-card-link">阅读深度专题 →</span>
           </a>
           <a href="/articles/12-brands-comparison/" class="op-glass-card op-card-pad">

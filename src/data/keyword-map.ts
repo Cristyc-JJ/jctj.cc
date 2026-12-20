@@ -24,7 +24,7 @@ export const KEYWORD_MAP: KeywordMapEntry[] = [
   { keyword: '高速机场推荐', category: '扩展词', targetUrl: '/network/', searchIntent: '高速专线架构原理与选型', contentType: '技术百科', section: '线路百科', primaryLinks: ['/ranking/', '/brands/edge-nova/'] },
   { keyword: '稳定机场推荐', category: '扩展词', targetUrl: '/articles/stable-airport-criteria/', searchIntent: '如何判断机场长期稳定性', contentType: '深度评测指南', section: '深度文章', primaryLinks: ['/network/', '/ranking/', '/troubleshooting/'] },
   { keyword: '便宜机场推荐', category: '扩展词', targetUrl: '/price/', searchIntent: '低门槛月付价格排行', contentType: '价格榜单', section: '机场排行榜', primaryLinks: ['/value/', '/brands/kexinyun/', '/brands/kuaili/'] },
-  { keyword: '性价比机场', category: '扩展词', targetUrl: '/value/', searchIntent: '每 GB 真实流量单价测算', contentType: '计算器与分析', section: '机场排行榜', primaryLinks: ['/articles/traffic-multiplier-explained/', '/price/'] },
+  { keyword: '性价比机场', category: '扩展词', targetUrl: '/value/', searchIntent: '每 GB 实际流量单价测算', contentType: '计算器与分析', section: '机场排行榜', primaryLinks: ['/articles/traffic-multiplier-explained/', '/price/'] },
   { keyword: '机场月付推荐', category: '扩展词', targetUrl: '/price/', searchIntent: '按月付试错筛选', contentType: '价格榜单', section: '机场排行榜', primaryLinks: ['/faq/monthly-vs-annual/', '/guide/'] },
   { keyword: '机场年付推荐', category: '扩展词', targetUrl: '/faq/monthly-vs-annual/', searchIntent: '月付 vs 年付风险对比', contentType: '问题详情页', section: '机场问题库', primaryLinks: ['/price/', '/2027/'] },
   { keyword: '机场节点推荐', category: '扩展词', targetUrl: '/nodes/', searchIntent: '节点地区与出口 IP 知识', contentType: '技术百科', section: '线路百科', primaryLinks: ['/ai/ip-exit-diagnostics/', '/network/'] },
