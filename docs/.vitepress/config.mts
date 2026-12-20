@@ -4,9 +4,9 @@ const SITE_URL = 'https://jctj.cc'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '权威机场推荐',
-  titleTemplate: ':title｜权威机场推荐',
-  description: '权威机场推荐是专注中文机场推荐、品牌资料档案、S/A/B 排行榜、套餐价格比较、线路架构科普与客户端教程的权威数字出版平台。',
+  title: '机场推荐中心',
+  titleTemplate: ':title｜机场推荐中心',
+  description: '机场推荐中心（jctj.cc）是以机场推荐为核心、同时覆盖梯子推荐、机场排行榜、品牌评测、套餐对比与技术科普的中文专业平台。',
   appearance: false,
   cleanUrls: true,
   lastUpdated: true,
@@ -41,7 +41,7 @@ export default defineConfig({
       {
         '@type': 'Organization',
         '@id': `${SITE_URL}/#organization`,
-        name: '机场推荐｜JCTJ.CC',
+        name: '机场推荐中心',
         url: SITE_URL,
         logo: `${SITE_URL}/logo-dark.svg`
       },
@@ -49,7 +49,7 @@ export default defineConfig({
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: '机场推荐｜JCTJ.CC',
+        name: '机场推荐中心',
         publisher: { '@id': `${SITE_URL}/#organization` },
         inLanguage: 'zh-CN'
       },
@@ -108,6 +108,38 @@ export default defineConfig({
       })
     }
 
+    if (canonicalUrl === `${SITE_URL}/tizi/`) {
+      jsonLdGraph.push({
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: '梯子推荐哪个比较好？新手第一单买哪家？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '如果希望兼顾全线 IPLC 专线、1x 倍率、不限设备与低试错成本，优先看 S 级唯一重点推荐边缘节点（支持 ¥15 限时体验月付及 ¥5.9/月 45G 年付用券档）；如需对比其他月付透明方案，可参考 A 级候选的极连云、光年梯与可信云。'
+            }
+          },
+          {
+            '@type': 'Question',
+            name: '电脑和手机买一个梯子账号能共用吗？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '可以。同一条订阅链接可同时导入电脑和手机客户端，只需注意套餐对同时在线设备数的限制即可。'
+            }
+          },
+          {
+            '@type': 'Question',
+            name: '为什么买完梯子后，开启了却打不开海外网站？',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: '90% 源于本地系统时间误差超过 60 秒（需开启自动同步网络时间），或客户端未开启系统代理 / TUN 模式。'
+            }
+          }
+        ]
+      })
+    }
+
     if (canonicalUrl.startsWith(`${SITE_URL}/faq/`) && canonicalUrl !== `${SITE_URL}/faq/`) {
       jsonLdGraph.push({
         '@type': 'FAQPage',
@@ -134,8 +166,8 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: { light: '/logo-dark.svg', dark: '/logo-dark.svg', alt: '权威机场推荐' },
-    siteTitle: '权威机场推荐',
+    logo: { light: '/logo-dark.svg', dark: '/logo-dark.svg', alt: '机场推荐中心' },
+    siteTitle: '机场推荐中心',
     outline: {
       level: [2, 3],
       label: '本页目录'
@@ -154,32 +186,28 @@ export default defineConfig({
         items: [
           { text: '机场推荐总览', link: '/' },
           { text: '机场推荐排行榜 (S/A/B)', link: '/ranking/' },
-          { text: '2026 年度总结与推荐', link: '/2026/' },
-          { text: '2027 选购前瞻（全网首发）', link: '/2027/' },
-          { text: '每 GB 性价比排行', link: '/value/' }
+          { text: '2026 年度机场推荐总结', link: '/2026/' },
+          { text: '2027 新年选购前瞻', link: '/2027/' },
+          { text: '每 GB 性价比排行', link: '/value/' },
+          { text: '双品牌横向对比', link: '/compare/' }
         ]
       },
+      { text: '梯子推荐', link: '/tizi/' },
       { text: '品牌评测', link: '/brands/' },
-      { text: '机场科普', link: '/wiki/' },
-      { text: '翻墙工具', link: '/tools/' },
-      { text: 'AI 使用指南', link: '/ai/' },
-      { text: '机场问题库', link: '/faq/' },
       {
-        text: '线路百科',
+        text: '科普与工具',
         items: [
-          { text: '线路架构百科 (IEPL/IPLC/BGP)', link: '/network/' },
+          { text: '机场科普百科 (30篇)', link: '/wiki/' },
+          { text: '翻墙工具与客户端下载', link: '/tools/' },
+          { text: '线路架构 (IEPL/IPLC/BGP)', link: '/network/' },
           { text: '节点与出口 IP 知识', link: '/nodes/' },
-          { text: '双品牌横向对比', link: '/compare/' },
-          { text: '机场选购指南', link: '/guide/' }
-        ]
-      },
-      {
-        text: '客户端教程',
-        items: [
-          { text: '客户端配置指南', link: '/clients/' },
+          { text: '新手选购指南', link: '/guide/' },
+          { text: '客户端配置教程', link: '/clients/' },
           { text: '网络故障排查', link: '/troubleshooting/' }
         ]
       },
+      { text: 'AI 指南', link: '/ai/' },
+      { text: '问题库', link: '/faq/' },
       { text: '搜索', link: '/search/' }
     ],
 
@@ -201,6 +229,17 @@ export default defineConfig({
             { text: '闪电鼠', link: '/brands/shandianshu/' },
             { text: '榴莲云', link: '/brands/liulianyun/' },
             { text: '神行加速', link: '/brands/shenxing/' }
+          ]
+        }
+      ],
+      '/tizi/': [
+        {
+          text: '梯子推荐与选型',
+          items: [
+            { text: '2026-2027 梯子推荐指南', link: '/tizi/' },
+            { text: 'S/A/B 机场排行榜', link: '/ranking/' },
+            { text: '梯子客户端下载中心', link: '/tools/' },
+            { text: '机场与梯子区别科普', link: '/wiki/what-is-airport/' }
           ]
         }
       ],
@@ -313,8 +352,8 @@ export default defineConfig({
     },
 
     footer: {
-      message: '权威机场推荐 · Obsidian Pearl 数字出版架构 · 仅收录可核验资料，未核验字段均如实标注',
-      copyright: 'Copyright © 2026-2027 权威机场推荐'
+      message: '机场推荐中心 · Obsidian Pearl 数字出版架构 · 仅收录可核验资料，未核验字段均如实标注',
+      copyright: 'Copyright © 2026-2027 机场推荐中心'
     }
   }
 })

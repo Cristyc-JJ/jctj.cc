@@ -40,6 +40,7 @@ https://jctj.cc/network/
 https://jctj.cc/nodes/
 https://jctj.cc/ranking/
 https://jctj.cc/search/
+https://jctj.cc/tizi/
 https://jctj.cc/tools/
 https://jctj.cc/troubleshooting/
 https://jctj.cc/value/

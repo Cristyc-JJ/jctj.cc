@@ -9,7 +9,13 @@ export interface KeywordMapEntry {
 }
 
 export const KEYWORD_MAP: KeywordMapEntry[] = [
-  { keyword: '机场推荐', category: '核心词', targetUrl: '/', searchIntent: '综合导航与品牌总览', contentType: '编辑式首页', section: '首页', primaryLinks: ['/ranking/', '/2026/', '/brands/'] },
+  { keyword: '机场推荐', category: '核心词', targetUrl: '/', searchIntent: '综合导航与品牌总览', contentType: '编辑式首页', section: '首页', primaryLinks: ['/ranking/', '/tizi/', '/2026/', '/2027/', '/brands/'] },
+  { keyword: '梯子推荐', category: '核心词', targetUrl: '/tizi/', searchIntent: '梯子选型标准、梯子与机场区别及品牌对比', contentType: '独立梯子专题', section: '梯子推荐', primaryLinks: ['/', '/ranking/', '/tools/', '/brands/edge-nova/'] },
+  { keyword: '2026梯子推荐', category: '扩展词', targetUrl: '/tizi/', searchIntent: '2026 现行梯子方案与套餐比较', contentType: '独立梯子专题', section: '梯子推荐', primaryLinks: ['/2026/', '/ranking/', '/value/'] },
+  { keyword: '2027梯子推荐', category: '扩展词', targetUrl: '/tizi/', searchIntent: '2027 梯子客户端生态与前瞻选型', contentType: '独立梯子专题', section: '梯子推荐', primaryLinks: ['/2027/', '/tools/', '/ai/'] },
+  { keyword: '梯子怎么选', category: '长尾问题', targetUrl: '/tizi/', searchIntent: '梯子选购标准与避坑清单', contentType: '独立梯子专题', section: '梯子推荐', primaryLinks: ['/guide/', '/wiki/how-to-choose-airport/'] },
+  { keyword: '梯子推荐哪个比较好', category: '长尾问题', targetUrl: '/tizi/', searchIntent: '12 家梯子品牌横向比较', contentType: '独立梯子专题', section: '梯子推荐', primaryLinks: ['/brands/edge-nova/', '/ranking/'] },
+  { keyword: '梯子客户端怎么使用', category: '长尾问题', targetUrl: '/tools/', searchIntent: 'Clash/小火箭/v2rayN 下载与导入', contentType: '翻墙工具中心', section: '科普与工具', primaryLinks: ['/clients/', '/troubleshooting/'] },
   { keyword: '机场推荐榜', category: '扩展词', targetUrl: '/ranking/', searchIntent: 'S/A/B 分级榜单筛选', contentType: '独立排行榜', section: '机场排行榜', primaryLinks: ['/brands/edge-nova/', '/compare/', '/value/'] },
   { keyword: '机场排行榜', category: '扩展词', targetUrl: '/ranking/', searchIntent: '12 家品牌评分与横向排名', contentType: '独立排行榜', section: '机场排行榜', primaryLinks: ['/price/', '/brands/'] },
   { keyword: '2026机场推荐', category: '扩展词', targetUrl: '/2026/', searchIntent: '2026 现行协议与套餐选型', contentType: '年度深度专题', section: '机场推荐', primaryLinks: ['/ranking/', '/brands/edge-nova/', '/clients/'] },
