@@ -24,6 +24,6 @@ schemaType: Article
 
 ## 延伸阅读
 
-- [成人向剧情短剧的类型与合法平台选择（18+）](/entertainment/mature-dramas/)
+- [黄果短剧与热门短剧平台观看指南](/entertainment/mature-dramas/)
 - [流媒体服务的地区限制与合法使用注意事项](/entertainment/legal-compliance/)
 - [什么是 Fake-IP 与 DNS 防泄露？](/wiki/fake-ip-dns/)

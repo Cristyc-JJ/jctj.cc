@@ -19,11 +19,10 @@ const sections = [
     url: '/entertainment/short-dramas/'
   },
   {
-    tag: '18+ 成人向专题',
-    title: '成人向剧情短剧的类型与合法平台选择 (18+)',
-    desc: '面向 18 岁及以上成年人，客观梳理海外持牌分级平台上的成人向剧情短剧类型与合规边界。',
-    url: '/entertainment/mature-dramas/',
-    isMature: true
+    tag: '热门短剧 · 黄果短剧',
+    title: '黄果短剧与热门短剧平台观看指南',
+    desc: '梳理黄果短剧、都市反转与海外竖屏短剧的热门类型、正版观看平台选择以及流畅播放网络配置。',
+    url: '/entertainment/mature-dramas/'
   },
   {
     tag: '海外流媒体 · 网络要求',
@@ -86,7 +85,7 @@ const sections = [
             <ul>
               <li>AI 漫剧技术与趋势</li>
               <li>精品竖屏短剧体验</li>
-              <li>成人向剧情短剧 (18+)</li>
+              <li>黄果短剧与热门平台</li>
               <li>海外流媒体网络要求</li>
               <li>短剧缓冲与画质排查</li>
               <li>影音隐私与合规指南</li>

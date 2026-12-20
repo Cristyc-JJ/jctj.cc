@@ -213,7 +213,7 @@ export default defineConfig({
           { text: '影视娱乐总览', link: '/entertainment/' },
           { text: 'AI 漫剧', link: '/entertainment/ai-comics/' },
           { text: '精品短剧', link: '/entertainment/short-dramas/' },
-          { text: '成人向剧情短剧 (18+)', link: '/entertainment/mature-dramas/' },
+          { text: '黄果短剧', link: '/entertainment/mature-dramas/' },
           { text: '海外流媒体指南', link: '/entertainment/streaming-guide/' },
           { text: '短剧观看体验', link: '/entertainment/viewing-experience/' },
           { text: '影音隐私与安全', link: '/entertainment/privacy-security/' }
@@ -369,7 +369,7 @@ export default defineConfig({
             { text: 'AI 漫剧：技术与观看', link: '/entertainment/ai-comics/' },
             { text: '2026 AI 漫剧趋势', link: '/entertainment/ai-comics-trends/' },
             { text: '精品竖屏短剧体验', link: '/entertainment/short-dramas/' },
-            { text: '成人向剧情短剧 (18+)', link: '/entertainment/mature-dramas/' },
+            { text: '黄果短剧专题', link: '/entertainment/mature-dramas/' },
             { text: '海外流媒体网络要求', link: '/entertainment/streaming-guide/' },
             { text: '流媒体机场选购指南', link: '/entertainment/streaming-airport-selection/' },
             { text: '短剧卡顿与画质排查', link: '/entertainment/viewing-experience/' },
