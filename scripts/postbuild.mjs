@@ -48,7 +48,39 @@ for (const { full, rel } of htmlFiles) {
   })
 }
 
-// 3. Write RSS 2.0 feed
+// 3. Write clean standard sitemap.xml (to both dist and docs/public for Git visibility)
+const todayIso = new Date().toISOString().slice(0, 10)
+const sitemapEntries = urls
+  .map((url) => {
+    let priority = '0.7'
+    let changefreq = 'weekly'
+    if (url === `${SITE_URL}/`) {
+      priority = '1.0'
+      changefreq = 'daily'
+    } else if (
+      url === `${SITE_URL}/ranking/` ||
+      url === `${SITE_URL}/tizi/` ||
+      url === `${SITE_URL}/2026/` ||
+      url === `${SITE_URL}/2027/` ||
+      url === `${SITE_URL}/brands/` ||
+      url === `${SITE_URL}/entertainment/`
+    ) {
+      priority = '0.9'
+      changefreq = 'daily'
+    }
+    return `  <url>\n    <loc>${url}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`
+  })
+  .join('\n')
+
+const cleanSitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapEntries}
+</urlset>
+`
+fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), cleanSitemapXml, 'utf8')
+fs.writeFileSync(path.resolve('docs/public/sitemap.xml'), cleanSitemapXml, 'utf8')
+
+// 4. Write RSS 2.0 feed
 const nowRfc = new Date().toUTCString()
 const rssItems = items
   .slice(0, 30)
