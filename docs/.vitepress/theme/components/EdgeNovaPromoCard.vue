@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import brandsData from '../../../../src/data/brands.json'
+import { randomizeLinkTarget } from '../../../../src/utils/brand-link'
 
 defineProps<{
   note?: string
@@ -24,7 +25,14 @@ const edge = brandsData.find((b) => b.id === 'edge-nova') || brandsData[0]
       </div>
     </div>
     <div class="op-edge-actions">
-      <a :href="edge.registerUrl" target="_blank" :rel="edge.relAttribute" class="op-edge-btn-primary">
+      <a
+        :href="edge.registerUrl"
+        target="_blank"
+        :rel="edge.relAttribute"
+        class="op-edge-btn-primary"
+        @click="randomizeLinkTarget(edge, $event)"
+        @auxclick="randomizeLinkTarget(edge, $event)"
+      >
         官方入口 ↗
       </a>
       <a href="/brands/edge-nova/" class="op-edge-btn-ghost">

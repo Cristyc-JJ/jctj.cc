@@ -1,7 +1,12 @@
 [
   {
     "brandId": "edge-nova",
-    "sourceUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "sourceUrl": "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "sourceUrls": [
+      "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9"
+    ],
     "probeStatus": "HTTP 200",
     "pageTitle": "edgenova 线路检测",
     "checkedAt": "2026-12-19",

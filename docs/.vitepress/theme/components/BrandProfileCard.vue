@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import brandsData from '../../../../src/data/brands.json'
 import sourcesData from '../../../../src/data/brand-sources.json'
+import { randomizeLinkTarget } from '../../../../src/utils/brand-link'
 
 const props = defineProps<{
   slug: string
@@ -37,6 +38,8 @@ const source = computed(() => sourcesData.find((s) => s.brandId === props.slug))
           target="_blank"
           :rel="brand.relAttribute"
           :class="brand.isFeatured ? 'op-btn-white-sm' : 'op-btn-obsidian'"
+          @click="randomizeLinkTarget(brand, $event)"
+          @auxclick="randomizeLinkTarget(brand, $event)"
         >
           访问官方入口 ↗
         </a>

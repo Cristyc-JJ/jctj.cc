@@ -3,6 +3,7 @@ import { ref, computed } from 'vue'
 import brandsData from '../../../../src/data/brands.json'
 import historyData from '../../../../src/data/brand-history.json'
 import { RANKING_ITEMS } from '../../../../src/data/ranking'
+import { randomizeLinkTarget } from '../../../../src/utils/brand-link'
 
 const featuredBrand = brandsData.find((b) => b.isFeatured) || brandsData[0]
 const allBrands = brandsData
@@ -113,6 +114,8 @@ function toggleFaq(idx: number) {
                 target="_blank"
                 :rel="featuredBrand.relAttribute"
                 class="op-btn-white"
+                @click="randomizeLinkTarget(featuredBrand, $event)"
+                @auxclick="randomizeLinkTarget(featuredBrand, $event)"
               >
                 前往官方注册 ↗
               </a>
@@ -269,6 +272,8 @@ function toggleFaq(idx: number) {
                 target="_blank"
                 :rel="brand.relAttribute"
                 class="op-btn-obsidian-sm"
+                @click="randomizeLinkTarget(brand, $event)"
+                @auxclick="randomizeLinkTarget(brand, $event)"
               >
                 官方入口 ↗
               </a>
@@ -326,7 +331,7 @@ function toggleFaq(idx: number) {
                 <td><code>{{ item.brand.couponCode }}</code></td>
                 <td>{{ item.brand.startingQuota }}</td>
                 <td>
-                  <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-table-link">注册 ↗</a>
+                  <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-table-link" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">注册 ↗</a>
                 </td>
               </tr>
             </tbody>

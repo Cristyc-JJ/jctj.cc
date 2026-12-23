@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
 import brandsData from '../../../../src/data/brands.json'
+import { randomizeLinkTarget } from '../../../../src/utils/brand-link'
 
 const brandASlug = ref('edge-nova')
 const brandBSlug = ref('jilianyun')
@@ -86,8 +87,8 @@ const brandB = computed(() => brandsData.find((b) => b.slug === brandBSlug.value
         </tr>
         <tr>
           <td>官方入口</td>
-          <td><a :href="brandA.registerUrl" target="_blank" :rel="brandA.relAttribute">前往核验 ↗</a></td>
-          <td><a :href="brandB.registerUrl" target="_blank" :rel="brandB.relAttribute">前往核验 ↗</a></td>
+          <td><a :href="brandA.registerUrl" target="_blank" :rel="brandA.relAttribute" @click="randomizeLinkTarget(brandA, $event)" @auxclick="randomizeLinkTarget(brandA, $event)">前往核验 ↗</a></td>
+          <td><a :href="brandB.registerUrl" target="_blank" :rel="brandB.relAttribute" @click="randomizeLinkTarget(brandB, $event)" @auxclick="randomizeLinkTarget(brandB, $event)">前往核验 ↗</a></td>
         </tr>
       </tbody>
     </table>

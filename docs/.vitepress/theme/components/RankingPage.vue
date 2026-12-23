@@ -3,6 +3,7 @@ import { ref, computed } from 'vue'
 import brandsData from '../../../../src/data/brands.json'
 import { RANKING_ITEMS, type RankingTier } from '../../../../src/data/ranking'
 import { RANKING_HISTORY } from '../../../../src/data/ranking-history'
+import { randomizeLinkTarget } from '../../../../src/utils/brand-link'
 
 type FilterKey = '全部' | 'S 级' | 'A 级' | 'B 级' | '月付' | '年付' | '不限时流量' | 'IEPL/IPLC'
 
@@ -119,7 +120,7 @@ function toggleDims(id: string) {
 
           <div class="op-card-footer">
             <div class="op-card-actions">
-              <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-btn-white">前往官方入口 ↗</a>
+              <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-btn-white" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">前往官方入口 ↗</a>
               <a :href="`/brands/${item.brand.slug}/`" class="op-btn-outline-silver">品牌档案</a>
               <a href="/2026/" class="op-btn-outline-silver">2026 深度推荐</a>
             </div>
@@ -177,7 +178,7 @@ function toggleDims(id: string) {
 
             <div class="op-card-footer">
               <div class="op-card-actions">
-                <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-btn-obsidian-sm">官方入口 ↗</a>
+                <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-btn-obsidian-sm" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">官方入口 ↗</a>
                 <a :href="`/brands/${item.brand.slug}/`" class="op-btn-pearl-sm">品牌档案</a>
               </div>
               <button type="button" class="op-dim-toggle" @click="toggleDims(item.brandId)">
@@ -224,7 +225,7 @@ function toggleDims(id: string) {
             <p class="op-b-pending">待核验：{{ item.pendingChecks.join('；') }}</p>
             <div class="op-card-actions">
               <a :href="`/brands/${item.brand.slug}/`" class="op-btn-pearl-sm">查看档案</a>
-              <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-btn-obsidian-sm">官方入口 ↗</a>
+              <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-btn-obsidian-sm" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">官方入口 ↗</a>
             </div>
           </article>
         </div>

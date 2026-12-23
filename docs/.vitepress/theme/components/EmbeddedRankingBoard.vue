@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import brandsData from '../../../../src/data/brands.json'
 import { RANKING_ITEMS } from '../../../../src/data/ranking'
+import { randomizeLinkTarget } from '../../../../src/utils/brand-link'
 
 const props = withDefaults(
   defineProps<{
@@ -57,7 +58,7 @@ const items = computed(() => {
           <span class="op-tier-tag" :class="`is-${item.tier.toLowerCase()}`">{{ item.tier }} 级</span>
           <span class="op-emb-price">¥{{ item.brand.discountedMonthlyPriceCny ?? item.brand.startingMonthlyPriceCny }}/月起</span>
           <a :href="`/brands/${item.brand.slug}/`" class="op-emb-link">档案</a>
-          <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-emb-cta">入口 ↗</a>
+          <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" class="op-emb-cta" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">入口 ↗</a>
         </div>
       </div>
     </div>
@@ -76,7 +77,7 @@ const items = computed(() => {
         <p class="op-emb-card-price">月付 ¥{{ item.brand.startingMonthlyPriceCny }}（折后 ¥{{ item.brand.discountedMonthlyPriceCny }}）· 码 <code>{{ item.brand.couponCode }}</code></p>
         <div class="op-emb-card-acts">
           <a :href="`/brands/${item.brand.slug}/`">档案</a>
-          <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute">官方入口 ↗</a>
+          <a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">官方入口 ↗</a>
         </div>
       </div>
     </div>
@@ -108,7 +109,7 @@ const items = computed(() => {
             <td>¥{{ item.brand.startingMonthlyPriceCny }}</td>
             <td><strong>¥{{ item.brand.discountedMonthlyPriceCny }}</strong></td>
             <td><code>{{ item.brand.couponCode }}</code></td>
-            <td><a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute">注册 ↗</a></td>
+            <td><a :href="item.brand.registerUrl" target="_blank" :rel="item.brand.relAttribute" @click="randomizeLinkTarget(item.brand, $event)" @auxclick="randomizeLinkTarget(item.brand, $event)">注册 ↗</a></td>
           </tr>
         </tbody>
       </table>
